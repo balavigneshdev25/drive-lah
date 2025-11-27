@@ -1,0 +1,129 @@
+@font-face {
+  font-family: "MuseoSansRounded";
+  src: url("./assets/fonts/MuseoSansRounded500.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MuseoSansRounded";
+  src: url("./assets/fonts/MuseoSansRounded500.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MuseoSansRounded";
+  src: url("./assets/fonts/MuseoSansRounded700.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MuseoSansRounded";
+  src: url("./assets/fonts/MuseoSansRounded900.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+body {
+  background-color: #fcfcfc;
+  font-family: "MuseoSansRounded", sans-serif;
+}
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  margin-top: 70px;
+}
+
+.setup-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  width: 100%;
+  gap: 0px;
+}
+
+.inner-layout {
+  display: flex;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  min-height: calc(100vh - 70px);
+  overflow-x: hidden;
+}
+
+.sidebar-wrapper {
+  width: 220px;
+}
+
+.content-area {
+  flex: 0 1 100%;
+  height: auto;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .sidebar-wrapper {
+    display: none;
+  }
+
+  .content-area {
+    width: 100%;
+    padding: 15px;
+    border: none;
+  }
+
+  .inner-layout {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+.footer {
+  bottom: 0;
+  left: 0;
+
+  padding: 16px;
+  background-color: #fff;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.next-btn {
+  padding: 10px 60px;
+  background-color: #ffcd05;
+  color: #026786;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 16px;
+  font-size: 16px;
+}
+
+.disabled-btn {
+  pointer-events: none;
+  cursor: not-allowed;
+  background-color: #ffe682;
+  color: #81b3c3;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    display: flex;
+    justify-content: center;
+  }
+}

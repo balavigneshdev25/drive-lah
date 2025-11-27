@@ -1,0 +1,249 @@
+.header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 2px;
+
+  h1 {
+    color: #026786;
+    margin: 0;
+    font-size: clamp(20px, 2.5vw, 28px);
+    font-weight: 700;
+  }
+
+  p {
+    color: #4a4a4a;
+    margin: 0;
+    font-size: clamp(14px, 2.5vw, 16px);
+    font-weight: 500;
+  }
+}
+
+.image-section {
+  width: 70%; // Desktop width
+  display: flex;
+  justify-content: flex-start;
+
+  @media (max-width: 768px) {
+    width: 100%; // Mobile width
+  }
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  p {
+    color: #026786;
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-weight: 900;
+    margin: 0;
+  }
+
+  span {
+    color: #026786;
+    font-size: 14px;
+  }
+}
+
+/* Default desktop */
+.border-line {
+  border-bottom: 1px solid #e6e6e6;
+  margin: 20px -20px 0 -20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .border-line {
+    border: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .border-line {
+    border: none;
+  }
+}
+
+.plan-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+
+  h3 {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: #4a4a4a;
+    font-weight: 500;
+    margin: 0;
+  }
+}
+
+/* ≈ Desktop / Large Screens */
+.plan-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); // 3 boxes in desktop
+  gap: 16px;
+
+  @media (max-width: 992px) {
+    grid-template-columns: repeat(2, 1fr); // 2 boxes in tablet
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr; // 1 box in mobile
+  }
+}
+
+/* Plan Card */
+.plan-box {
+  background-color: #fcfcfc;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  flex: 1;
+  text-transform: capitalize;
+
+  h3 {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: #026786;
+    font-weight: 500;
+    margin: 0;
+  }
+
+  .plan-details {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    p {
+      color: #4a4a4a;
+      font-size: clamp(12px, 2.3vw, 14px);
+      margin: 0;
+    }
+  }
+}
+.active-plan {
+  background-color: #f2fafb;
+  border: 1px solid #00a3ad;
+}
+
+/* 📱 Mobile & Small Devices */
+/* Tablet (2 boxes per row) */
+@media (max-width: 992px) {
+  .plan-list {
+    flex-wrap: wrap;
+  }
+
+  .plan-box {
+    flex: 0 0 calc(50% - 12px);
+  }
+}
+
+/* Mobile (1 box per row) */
+@media (max-width: 600px) {
+  .plan-box {
+    flex: 0 0 100%;
+    background-color: #fcfcfc;
+  }
+}
+
+.add-on-section {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  h3 {
+    font-size: clamp(18px, 2.5vw, 18px);
+    color: #4a4a4a;
+    font-weight: 500;
+    margin: 0;
+  }
+}
+
+.add-on-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+
+  @media (max-width: 992px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.add-on-box {
+  position: relative; 
+  background-color: #fcfcfc;
+  border: 1px solid #e6e6e6;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  border-radius: 4px;
+  cursor: pointer;
+  overflow: visible;
+  p {
+    color: #026786;
+    margin: 0;
+    font-weight: 500;
+  }
+  .custom-radio {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #00a3ad;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s;
+  }
+
+  .coming-badge {
+    position: absolute;
+    top: -8px; 
+    left: 6px; 
+    background-color: #e8e8e8;
+    color: #7c7c7c;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: bold;
+    z-index: 1;
+  }
+
+  .custom-radio:checked {
+    border-color: #00a3ad; 
+  }
+
+  .custom-radio:checked::before {
+    content: "";
+    position: absolute;
+    inset: 2px; 
+    background: #00a3ad; 
+    border-radius: 50%;
+  }
+}
+
+.subscription-footer {
+  padding: 10px 0;
+  text-align: left;
+
+  p {
+    margin: 4px 0;
+    font-size: clamp(14px, 2.5vw, 16px);
+    color: #4a4a4a;
+  }
+  span {
+    color: #00a3ad;
+    font-size: clamp(14px, 2.5vw, 16px);
+    text-decoration: underline;
+  }
+}

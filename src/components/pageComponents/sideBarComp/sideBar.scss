@@ -1,0 +1,44 @@
+.sidebar {
+  width: 200px;
+  height: calc(100vh - 70px);
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar p {
+  text-transform: capitalize;
+}
+
+.sidebar-item {
+  padding: 12px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #026786;
+  transition: 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+
+  p {
+    margin: 0;
+    font-weight: 700;
+  }
+}
+
+.sidebar-item.active {
+  color: #00a3ad;
+  border-left: 4px solid #00a3ad;
+  p {
+    font-weight: 900;
+  }
+}
+
+.inactive {
+  cursor: default;
+}
+.disableMenu p {
+  color: #b2b2b2;
+  font-weight: 300;
+}

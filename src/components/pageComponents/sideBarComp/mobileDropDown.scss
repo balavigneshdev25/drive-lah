@@ -1,0 +1,29 @@
+.mobile-dropdown {
+  display: none;
+  padding: 10px;
+  background: #fff;
+}
+
+.mobile-select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  background: #fff;
+}
+
+.mobile-select:disabled {
+  background-color: #f2f2f2;
+}
+
+.mobile-select option:disabled {
+  color: #bbb;
+}
+
+@media (max-width: 768px) {
+  .mobile-dropdown {
+    display: block;
+  }
+}

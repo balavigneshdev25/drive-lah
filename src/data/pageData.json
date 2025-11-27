@@ -1,0 +1,43 @@
+{
+  "SideBarList": [
+    "location",
+    "about",
+    "features",
+    "rules",
+    "pricing",
+    "promotion",
+    "pictures",
+    "insurance",
+    "subscription",
+    "device",
+    "easy access"
+  ],
+  "PlanList": [
+    {
+      "planName": "Just mates",
+      "GPS": "Bring your own GPS",
+      "mileage": "Mileage reporting to be done by you",
+      "keyHandOver": "In-person key handover to guests",
+      "price": "free"
+    },
+    {
+      "planName": "Good mates",
+      "GPS": "Primary GPS included",
+      "mileage": "Automated mileage calculations",
+      "keyHandOver": "In-person key handover to guests",
+      "price": 10
+    },
+    {
+      "planName": "Best mates",
+      "GPS": "Keyless access technology",
+      "mileage": "Automated mileage calculations",
+      "keyHandOver": "Remote handover to guests",
+      "price": "30"
+    }
+  ],
+  "AddOns": [
+    { "value": "BYO secondary GPS - $5/month", "status": "active","visible":["Just mates","Good mates","Best mates"] },
+    { "value": "BYO lockbox - $10/month", "status": "active","visible":["Good mates"] },
+    { "value": "Between trip insurance", "status": "comming soon","visible":["Best mates"] }
+  ]
+}
